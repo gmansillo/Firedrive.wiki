@@ -4,4 +4,4 @@ In Simple File Manager every file is protected by extnernal access and is stored
 This component supports multilanguage websites and comes already traslated in English and Italian. You can get other translations via the localized Joomla! communities.
 ***
 This is a work in progress.
-If you're willing to contribute, please reach out!
+If you're willing to contribute, please [reach out](mailto:giovanni.mansillo@gmail.com)!
