@@ -1,3 +1,4 @@
+###How to install SimpleFileManager
 Installing SimpleFileManager is very simple:  
 
 1. After downloading SimpleFileManager from [here](http://www.simplefilemanager.eu), log into your Joomla Dashboard.  
