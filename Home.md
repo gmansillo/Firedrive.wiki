@@ -1,3 +1,4 @@
+###Learning ScrollMagic  
 Welcome to the SimpleFileManager learning resource.  
 Please use the menu on the right to navigate. 
 
