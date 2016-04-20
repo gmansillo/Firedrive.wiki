@@ -8,3 +8,12 @@ Installing SimpleFileManager is very simple. You can refer to the official Jooml
 
 When the component has been uploaded and installed successfully, you will receive a confirmation message.  
 SimpleFileManager doesn't have any additional steps to take after the basic upload and installation, so now you are ready to start using the component as you like!
+
+###Creating an managing categories in SimpleFileManager  
+Each time you upload a document, you have to assign it to a category. Categories can give you more options for structuring your documents. For example you can group similar documents in one category and create a page that displays the intros of all the files. Let's see how to create new categories.  
+
+To add a new category go to Components -> Simple File Manager -> Categories. Then click on the green "Add category" button in the toolbar.  
+Categories don't have a lot of properties. If you plan to have many categories, you can write a brief description of each one of them in order to avoid mistakes when you add documents to them. However, adding description is not mandatory, so you can simply add Title for your category and press the green Save button.  
+That's it. Now you can add new documents to your website and you can choose them to belong to the newly created category.
+
+The same interface could be used to edit, manage and delete categories. Simply use the other buttons in the Joomla! toolbar.
