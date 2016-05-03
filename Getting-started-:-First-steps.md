@@ -32,3 +32,8 @@ If you've already created at least one category in Joomla! backend, you are read
 6. You've done!
 
 NB: SimpleFileManager doesn't put a limit to upload file size but your provider does! Take a look at [this page](http://) to learn more.
+
+### Publishing a download centre
+Now that you have uploaded your documents it's time to show them to the world! Let's see how to publish a download centre in Joomla!.
+
+For creating a new menu item linked to Simple File Manager follow this [tutorial](https://docs.joomla.org/Adding_a_new_menu_item). I'm working to the documentation. Sorry for the inconvenience
