@@ -27,5 +27,8 @@ If you've already created at least one category in Joomla! backend, you are read
 1. To upload a new document go to Components -> Simple File Manager -> **Documents**. 
 2. Click on the green "**New**" button in the toolbar. 
 3. You'll see a page full of parameters, but don't worry: only three of these are required! Just choose a file name, select a category and upload your file!
-4. When done, click on the green "**Save**" button in order to confirm your settings.
-5. You've done!
+4. When done, click on the green "**Save**" button in order to confirm your settings. Saving will take some time depending on uploaded file size. 
+5. You'll get a confirmation message informing you that the file has been successfully added to SimpleFileManager.
+6. You've done!
+
+NB: SimpleFileManager doesn't put a limit to upload file size but your provider does! Take a look at [this page](http://) to learn more.
