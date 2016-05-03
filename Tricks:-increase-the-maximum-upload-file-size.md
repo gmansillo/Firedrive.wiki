@@ -1,28 +1,18 @@
-> NB: SimpleFileManager doesn't limit the upload file size: this behavior only depends on PHP global settings.  
-
 On certain servers the maximum allowed size for uploading files is very low and some users can get some troubles because of this. Although this limit can't be removed, sometimes it can be set to higher values. Here’s how to do it.
 
+> Note: SimpleFileManager doesn't limit the upload file size: this behavior only depends on PHP global settings.  
+
 ### How to increase the maximum upload file size in Apache 
-> NB: This value isn't always editable, it depends on your hosting plan. Also the way to do it can change depending on server configuration. 
-> NB: Most of the steps that follow require you to access your site via FTP.  
+> Note: this value isn't always editable, it depends on your hosting plan. Also the way to do it can change depending on server configuration.   
 
-Before you even start trying out different solutions, it can be useful to try and get some details about how PHP is configured on your site. Luckily, PHP has a simple function to help you do this. Create a new file in a text editor of your choice, and add this line of code to it:
-<?php phpinfo(); ?>
-Name the file “info.php” and save it. Then, FTP into the root directory of your server, where WordPress is installed, and drag in info.php. Next, visit “http://yoursite.com/info.php”, replacing “yoursite.com” with the actual URL of your live site. This will give you a full list of details about your PHP configuration.
-PHP info file
-Pay special attention to the version of PHP you are running
-There’s a lot here, but you can ignore most of it. The most important part of this file is which PHP version you are running. This will be shown in block letters at the top, for instance “PHP Version 5.4.16”. It’s most important to pay attention to the first number of your version. You will either be running a version of PHP 4 or PHP 5. Some of the tips outlined here will require you to know which version you are running, so take note of it.
-There are three settings within the PHP info file that are relevant to your upload limit. You can search through the file to see what they are currently set to.
-memory_limit – This defines how much memory is allocated to PHP. You will simply need to ensure that this number is as high or higher than the upload limit you want to set.
-post_max_size – This defines the maximum size that is handled in a POST request. We will need to set this to our new upload limit.
-upload_max_filesize – This defines the maximum size for file uploads. This will also be set to our new upload limit.
-Now that we have a little bit of info about our PHP set-up, we can try a few different methods for increasing our file size limit.
-Editing PHP.ini
+> Note: most of the steps that follow require you to access your site via FTP.  
 
-If you Google around for ways to increase your upload limit in WordPress, you will probably stumble across a variety of answers. Most of these are workarounds, but the best way to increase the file upload size is to make changes to your server’s php.ini file. The php.ini file contains all of your PHP’s configuration details, and will let you change the values you saw on your PHP info page.
-Note: Before you start making changes to your server’s configuration, you should make a backup of your site and database. If you find your php.ini file, you will also want to back this file up locally.
-Depending on your web host, you may be able to edit this php.ini file directly. To find this file, FTP into your site, and go to the folder that your WordPress install is in. This usually exists in an “html” or “www” folder. What you will need to do is navigate via FTP to the absolute root directory. This will typically be one or two directories higher than where the WordPress files live.
-From the root directory of your server, you are looking for the folder that your php.ini file is located. This is typically in a “conf” or “etc” folder. Search through these folders to find a file labeled “php.ini”. If you are unable to locate it, trying searching through your web host’s knowledge base to find its location.
+## Editing PHP.ini
+The best way to increase the file upload size is to make changes to your server’s php.ini file. The php.ini file contains all of your PHP’s configuration details, and will let you change them.
+
+> Note: Before you start making changes to your server’s configuration, you should make a backup of this file. Depending on your web host, you may be able to edit this php.ini file directly. This file is typically stored in a “conf” or “etc” folder under your web server root. 
+`test`
+
 Drag this file to somewhere on your local hard drive, and open it up in any text editor. We will be modifying a few values, so you will need to search through the file to find them. For purposes of demonstration, I am going to increase my upload limit to 64 MB. You can go higher than this, but it’s not recommended that you go higher than 128 MB.
 The PHP.ini file
 A snippet from php.ini
