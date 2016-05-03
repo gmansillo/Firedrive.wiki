@@ -1,6 +1,6 @@
 ###Learning SimpleFileManager  
 Welcome to the SimpleFileManager learning resource.  
-Please use the menu on the right to navigate. 
+Please use the menu on the right to navigate the documentation. 
 
 ***
 
