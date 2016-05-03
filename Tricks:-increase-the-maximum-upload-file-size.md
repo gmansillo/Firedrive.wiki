@@ -7,7 +7,7 @@ On certain servers the maximum allowed size for uploading files is very low and 
 
 > Note: most of the steps that follow require you to access your site via FTP.  
 
-## Editing PHP.ini
+#### Editing PHP.ini
 The best way to increase the file upload size is to make changes to your server’s php.ini file. The php.ini file contains all of your PHP’s configuration details, and will let you change them.
 
 > Note: Before you start making changes to your server’s configuration, you should make a backup of this file. Depending on your web host, you may be able to edit this php.ini file directly. This file is typically stored in a “conf” or “etc” folder under your web server root. 
