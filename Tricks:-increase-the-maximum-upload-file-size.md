@@ -1,10 +1,11 @@
-> NB: SimpleFileManager doesn't limit the upload file size. This value depends on PHP global settings. 
+> NB: SimpleFileManager doesn't limit the upload file size: this behavior only depends on PHP global settings.  
 
-On certain servers the maximum allowed size for uploading files is very low and some users can get some troubles because of this. Although this limit can't be removed, sometimes this limit can be set to higher values. Here’s how to do it.
+On certain servers the maximum allowed size for uploading files is very low and some users can get some troubles because of this. Although this limit can't be removed, sometimes it can be set to higher values. Here’s how to do it.
 
 ### How to increase the maximum upload file size in Apache 
 > NB: This value isn't always editable, it depends on your hosting plan. Also the way to do it can change depending on server configuration. 
-> NB: Most of the steps that follow require you to access your site via FTP.
+> NB: Most of the steps that follow require you to access your site via FTP.  
+
 Before you even start trying out different solutions, it can be useful to try and get some details about how PHP is configured on your site. Luckily, PHP has a simple function to help you do this. Create a new file in a text editor of your choice, and add this line of code to it:
 <?php phpinfo(); ?>
 Name the file “info.php” and save it. Then, FTP into the root directory of your server, where WordPress is installed, and drag in info.php. Next, visit “http://yoursite.com/info.php”, replacing “yoursite.com” with the actual URL of your live site. This will give you a full list of details about your PHP configuration.
