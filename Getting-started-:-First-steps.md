@@ -20,3 +20,12 @@ Each time you upload a document, you have to assign it to a category. Categories
 That's it. Now you can add new documents to your website and you can choose them to belong to the newly created category.
 
 The same interface could be used to edit, manage and delete categories. Simply use the right buttons in the Joomla! toolbar! ;)
+
+###Uploading new documents
+If you've already created at least one category in Joomla! backend, you are ready to start uploading your documents. This procedure is very simple (didn't expect that? ;) )
+
+1. To upload a new document go to Components -> Simple File Manager -> **Documents**. 
+2. Click on the green "**New**" button in the toolbar. 
+3. You'll see a page full of parameters, but don't worry: only three of these are required! Just choose a file name, select a category and upload your file!
+4. When done, click on the green "**Save**" button in order to confirm your settings.
+5. You've done!
