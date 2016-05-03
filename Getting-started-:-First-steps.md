@@ -1,13 +1,14 @@
 ###How to install SimpleFileManager
-Installing SimpleFileManager is very simple. You can refer to the official Joomla! [documentation](https://docs.joomla.org/Installing_an_extension) or you can follow these simple steps:  
+Installing SimpleFileManager is very simple if you follow these steps:
 
 1. Get a SimpleFileManager installation package from [here](http://www.simplefilemanager.eu);  
 2. Log into your Joomla **Dashboard**.
-3. In the top menu, hover over **Extensions** and then click **Extension Manager**.  
-4. Under **Upload Package File**, click Browse and select the installation package that you downloaded before. Then click **Upload & Install**.  
-
-When the component has been uploaded and installed successfully, you will receive a confirmation message.  
-SimpleFileManager doesn't have any additional steps to take after the basic upload and installation, so now you are ready to start using the component as you like!
+3. In the top menu, hover over **Extensions** then click **Extension Manager**.  
+4. Under **Upload Package File**, click **Browse** and select the installation package that you downloaded before then click **Upload & Install**.  
+5. When the component has been uploaded and installed successfully, you will receive a confirmation message. 
+6. You've done!
+ 
+SimpleFileManager doesn't have any additional steps to take after the basic installation, so now you are ready to start using the component as you like! If you need further informations about this procedure, please refer to the official Joomla! [documentation](https://docs.joomla.org/Installing_an_extension).
 
 ###Creating an managing categories in SimpleFileManager  
 Each time you upload a document, you have to assign it to a category. Categories can give you more options for structuring your documents. For example you can group similar documents in one category and create a page that displays the intros of all the files. Let's see how to create new categories:   
