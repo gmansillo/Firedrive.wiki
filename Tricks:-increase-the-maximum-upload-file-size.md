@@ -19,18 +19,23 @@ When you save your modifications, it may take a little while for these changes t
 #### Uploading your own PHP.ini
 
 If you are unable to find your php.ini file, or if your web host does not give you access to it, you may be able to upload your own file to override the default settings. To do so, create a new file named PHP.ini and paste in the following code:
-```memory_limit = 64M
+
+```
+memory_limit = 64M
 upload_max_filesize = 64M
 post_max_size = 64M
 file_uploads = On
 max_execution_time = 300
 ```
+
 Once again, if you have the ability to restart your server you should, then clear your browser and site’s cache.
 
 #### Using .user.ini
 If that method still isn’t working for you, you may have another option. This will only work if you are using a version of PHP > 5. Otherwise, you can skip this section.
 Create a new file, and this time call it “.user.ini”. In that file, paste the following code:
-```upload_max_filesize = 64M
+
+```
+upload_max_filesize = 64M
 post_max_size = 64M
 memory_limit = 64M
 max_execution_time = 300
@@ -41,18 +46,26 @@ You can change the value of 64M to match your new desired upload limit. Save thi
 If you’ve tried the php.ini solutions, and none of them worked, there may be a solution that lies in your htaccess file. In general, htaccess is used to configure an Apache server. However, it can also be used to change PHP values, if your PHP version is set up as an Apache module.
 Before you edit your htaccess file, make sure you have a backup. Changing this has the ability to cause an Internal Server Error or a blank white screen, which can easily be removed by simply re-uploading your original htaccess file.
 To access your file go to the root of your web server, then open up the file labeled “.htaccess” to edit. At the bottom of the file, paste in this code:
-```php_value upload_max_filesize 64M
+
+```
+php_value upload_max_filesize 64M
 php_value post_max_size 64M
 php_value max_execution_time 300
-php_value max_input_time 300```
+php_value max_input_time 300
+```
+
 Then save this back to your server. Visit your site, and look for any errors. If you run into any problems, upload the backup htaccess file you saved locally.
 
 #### Joomla! Config File
 If all else fails, there is one more trick you can try. This will require editing your Joomla! files directly.
 The first step is to find your Joomla! configuration.php file. Open it up, and at the very top, insert:
+
+```
 @ini_set( 'upload_max_size' , '64M' );
 @ini_set( 'post_max_size', '64M');
 @ini_set( 'max_execution_time', '300' );
+```
+
 This may be able to edit your server’s php.ini file at runtime. Historically, this is the most effective solution. But on some older set-ups or shared servers, this can sometimes be effective. Once again, clear your browser and site cache before checking if your new limit has taken effect.
 
 #### Contacting your Web Host
