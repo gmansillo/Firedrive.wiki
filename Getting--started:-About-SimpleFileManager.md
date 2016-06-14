@@ -1,4 +1,5 @@
-Simple File Manager is a free Joomla! 3 component for creating download centers. It allows you to manage document access and to define additional metadata to your files such as:
+Simple File Manager is a free Joomla! 3 component for creating download centers. It allows you to easily manage document access and to define additional metadata for your files. For example, for each document you can set:  
+
 * Title
 * Description
 * Category
