@@ -1,0 +1,1 @@
+Since the notification email is generated according to the user language, its content is stored in a translation string.
