@@ -1,4 +1,4 @@
-![](https://maxcdn.icons8.com/wp-content/uploads/2015/12/user_manual.png)
+![](http://www.theresadalayne.com/wp-content/uploads/2014/02/book-icon.png)
 
 ###Learning SimpleFileManager  
 
