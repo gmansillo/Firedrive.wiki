@@ -1,6 +1,6 @@
-###Learning SimpleFileManager  
-
 ![](https://maxcdn.icons8.com/wp-content/uploads/2015/12/user_manual.png)
+
+###Learning SimpleFileManager  
 
 Welcome to the SimpleFileManager learning resource. Please use the menu on the right to navigate the documentation.  
 
