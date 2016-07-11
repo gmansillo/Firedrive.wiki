@@ -3,7 +3,7 @@ Simple File Manager has a lot of compelling features, including automatic notifi
 Here is an (almost) complete list of Simple File Manager global settings:  
 
 |                             |   |   |
-| ----------------------------| --| --|
+| ----------------------------|---|---|
 | Send email when upload      |   |   |
 | New file (days)             |   |   |
 | 'New file' label            |   |   |
