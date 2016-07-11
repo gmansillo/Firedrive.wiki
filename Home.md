@@ -1,6 +1,6 @@
-![](http://www.theresadalayne.com/wp-content/uploads/2014/02/book-icon.png)
-
 ###Learning SimpleFileManager  
+
+![](http://www.theresadalayne.com/wp-content/uploads/2014/02/book-icon.png)
 
 Welcome to the SimpleFileManager learning resource. Please use the menu on the right to navigate the documentation.  
 
