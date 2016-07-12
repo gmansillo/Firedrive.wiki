@@ -1,9 +1,11 @@
-Simple File Manager has a lot of compelling features, including automatic notifications via email and a responsive interface. **Global options** offer you the possibility to customize them. You can manage global options clicking on the "Options" button in component admin view.
+Simple File Manager has a lot of compelling features, including automatic email notifications and a clear responsive interface. Global options offer you the possibility to customize them.
 
-Here is an (almost) complete list of Simple File Manager global settings:  
+You can manage **Global Options** clicking on the "Options" button in Simple File Manager admin view. Here is an (almost) complete list of Simple File Manager global settings:  
 
-| Send email when upload      |   |   |
+
+| Option/Functionality                      | Description  |   |
 | ----------------------------|---|---|
+| Send email when upload      |   |   |
 | New file (days)             |   |   |
 | 'New file' label            |   |   |
 | Force file download         |   |   | 
