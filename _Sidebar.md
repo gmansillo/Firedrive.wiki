@@ -5,4 +5,4 @@
 
 ### Tricks  
 [Edit notification email contents](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-Edit-notification-email-contents)  
-[Increase the maximum upload file size](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-increase-the-maximum-upload-file-size)
+[Increase max upload file size](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-increase-the-maximum-upload-file-size)
