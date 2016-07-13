@@ -1,6 +1,6 @@
-###Creating an managing categories in SimpleFileManager  
-
 Each time you upload a document, you have to assign it to a category. If it's the first time you upload a document you need to create a new one.  
+
+###Creating an managing categories in SimpleFileManager  
 
 Categories can give you more options for structuring your documents. For example you can group similar documents in one category and create a page that displays the intros of all the files. Let's see how to create categories:   
 
