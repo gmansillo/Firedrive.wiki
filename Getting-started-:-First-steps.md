@@ -1,4 +1,4 @@
-Simple File Manager is very easy to use. Anyway, if it's the first time you use it, I would recommend you to read those few lines.
+Simple File Manager is very easy to use. Anyway, if it's the first time you use it, I would recommend you to read these few lines before starting.
 
 ###Creating an managing categories in SimpleFileManager  
 
