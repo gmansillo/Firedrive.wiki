@@ -3,7 +3,7 @@ Simple File Manager has a lot of compelling features, including automatic email 
 You can manage Global Options by clicking on the **"Options" button** in Simple File Manager admin view. Here is an (almost) complete list of Simple File Manager global settings:  
  
     
-| Option/Functionality                      | Description  |  Default value |
+| Option/Functionality                      | Description   | Default value  |
 | ------------------------------------------|--------------|---|
 | **Send email when upload**                    | Enable/Disable automatic email notification for single users. If Enabled, Simple File Manager will send an email to the user when a reserved document is uploaded. |  No |
 | **New file (days)**                           | Set how many days a document should be considered "new" |  7 |
