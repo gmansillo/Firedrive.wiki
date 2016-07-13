@@ -10,7 +10,7 @@ Categories can give you more options for structuring your documents. For example
 
 That's it. Now you can add new documents to your website and you can choose them to belong to the newly created category.
 
-The same interface could be used to edit, manage and delete categories. Simply use the right buttons in the Joomla! toolbar! ;)
+The same interface could be used to edit, manage and delete categories. Simply use right buttons in the Joomla! toolbar! ;)
 
 ###Uploading new documents
 If you've already created at least one category in Joomla! backend, you are ready to start uploading your documents. This procedure is very simple (didn't expect that? ;) )
