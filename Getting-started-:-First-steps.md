@@ -1,4 +1,4 @@
-Each time you upload a document, you have to assign it to a category. If it's the first time you upload a document you need to create a new one.  
+Each time you upload a document, you have to assign it to a category. If it's the first time you upload a document, you need to create a new one.  
 
 ###Creating an managing categories in SimpleFileManager  
 
