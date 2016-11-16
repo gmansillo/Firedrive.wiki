@@ -24,7 +24,7 @@ If you've already created at least one category in Simple File Manager backend, 
 5. You'll get a confirmation message informing you that the file has been successfully added to SimpleFileManager.
 6. You've done!
 
-NB: SimpleFileManager doesn't put a limit to upload file size but your provider does! Take a look at [this page](http://stackoverflow.com/questions/2184513/php-change-the-maximum-upload-file-size) 🔗  to learn more.
+NB: SimpleFileManager doesn't put a limit to upload file size but your provider does! Take a look at [this page](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-increase-the-maximum-upload-file-size) 🔗  to learn more.
 
 ### Publishing a download centre
 Now that you have uploaded your documents it's time to show them to the world (or just to the user they are addressed!). To make your download center reachable from the frontend, you have to add a Simple File Manager menu item
