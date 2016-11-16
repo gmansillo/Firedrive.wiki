@@ -3,7 +3,7 @@ A menu item is the most suitable way to reach Simple File Manager sections from 
 To add a new Menu Item, follow these simple steps:
 
 1. Log in to the Joomla! back-end.
-2. If needed, create a new Menu using the **Menu Manager**.
+2. If needed, create a new Menu using the Menu Manager.
 3. Open the **Menu Item Manager** in one of the following ways:
         * Select the Menu you wish to add an item to from the "Menus" drop-down menu.
         * From the Menu Manager, click the Edit Menu Item(s) icon for the desired Menu.
