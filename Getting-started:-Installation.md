@@ -4,8 +4,8 @@ Simple File Manager needs to be installed in your Joomla! installation before yo
 
 Installing SimpleFileManager in Joomla! 3 is very simple. All you need to do is:
 
-1. Get a SimpleFileManager installation package from [here](https://github.com/gmansillo/simplefilemanager/releases);  
-2. Log into your Joomla **Dashboard**;
+1. Get a SimpleFileManager installation package from [here](http://www.simplefilemanager.eu/) 🔗 ; 
+2. Log into your Joomla administration **Control Panel**;
 3. In the top menu, hover over **Extensions** then click **Extension Manager**; 
 4. Under **Upload Package File**, click **Browse** and select the installation package that you downloaded before;
 5. Click on **Upload & Install** button. You've done! 
