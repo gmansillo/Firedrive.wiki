@@ -1,9 +1,8 @@
-Simple File Manager is very easy to use. Anyway, if it's the first time you use it, I would recommend you to read these few lines before starting.
+Let's see how to upload new documents into Simple File Manager!
 
-###Creating an managing categories in SimpleFileManager  
+> 💡 Each time you upload a document, you have to assign it to an existing **category**. If it's the first time you upload a document, you probably need to create a new one before.  
 
-Each time you upload a document, you have to assign it to a category. If it's the first time you upload a document, you need to create a new one.  
-
+###Creating an managing categories
 Categories can give you more options for structuring your documents. For example you can group similar documents in one category and create a page that displays the intros of all the files. Let's see how to create categories:   
 
 1. To add a new category go to **Components** -> **Simple File Manager** -> **Categories**.
@@ -24,7 +23,7 @@ If you've already created at least one category in Simple File Manager backend, 
 5. You'll get a confirmation message informing you that the file has been successfully added to SimpleFileManager.
 6. You've done!
 
-NB: SimpleFileManager doesn't put a limit to upload file size but your provider does! Take a look at [this page](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-increase-the-maximum-upload-file-size) 🔗  to learn more.
+NB: SimpleFileManager doesn't put a limit to upload file size but your provider does! Take a look at [this page](http://stackoverflow.com/questions/2184513/php-change-the-maximum-upload-file-size) 🔗  to learn more.
 
 ### Publishing a download centre
 Now that you have uploaded your documents it's time to show them to the world (or just to the user they are addressed!). To make your download center reachable from the frontend, you have to add a Simple File Manager menu item
