@@ -1,7 +1,7 @@
 ## Menu
 ### Getting Started
 [Installation](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Installation)  
-[First Steps](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started-:-First-steps)  
+[Upload documents](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started-:-First-steps)  
 [Linking to menu](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Linking-to-menu)  
 [Global Options](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Global-options)  
 
