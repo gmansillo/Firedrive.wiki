@@ -1,4 +1,7 @@
-## Menu
+![](http://gmansillo.github.io/simple/logo.png)
+
+## Simple
+
 ### Getting Started
 [Installation](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Installation)  
 [Uploading documents](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started-:-Uploading-documents)  
