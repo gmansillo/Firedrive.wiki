@@ -4,7 +4,7 @@ Simple
 ===============
 
 ### Getting Started
-* [Categories management categories](https://github.com/gmansillo/simple/wiki/Managing-categories)  
+* [Categories management](https://github.com/gmansillo/simple/wiki/Managing-categories)  
 * [Documents management](https://github.com/gmansillo/simple/wiki/Getting-started-:-Uploading-documents)  
 * [Linking to menu](https://github.com/gmansillo/simple/wiki/Getting-started:-Linking-to-menu)  
 * [Global Options](https://github.com/gmansillo/simple/wiki/Getting-started:-Global-options)  
