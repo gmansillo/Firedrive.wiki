@@ -17,10 +17,16 @@ At this moment, Simple supports only Joomla 3. Older versions aren't compatible 
 ## First steps
 Start creating at least one category from **Components** -> **Documents** -> **Catgegories**, then upload you can upload documents from **Components** -> **Documents** -> **Documents**. If you prefer to copy and paste:
 
-```Category management: http://yoursite.com/administrator/index.php?option=com_categories&extension=com_simplefilemanager  
-```Document management: http://yoursite.com/administrator/index.php?option=com_simplefilemanager&view=simplefilemanagers
-
-
-
+Category management
+```
+http://yoursite.com/administrator/index.php?option=com_categories&extension=com_simplefilemanager  
+```
+Document management: 
+```
+http://yoursite.com/administrator/index.php?option=com_simplefilemanager&view=simplefilemanagers
+```  
+  
+  
+  
 > 💡 **Documentation is still a work in progress** then some contents could be unavailable. If you're willing to contribute, please [reach out](mailto:giovanni.mansillo@gmail.com)!
 
