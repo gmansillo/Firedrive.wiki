@@ -3,9 +3,8 @@
 ## Simple
 
 ### Getting Started
-[Installation](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Installation)  
-[Uploading documents](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started-:-Uploading-documents)  
-[Managing categories](https://github.com/gmansillo/simplefilemanager/wiki/Managing-categories)  
+[Categories management categories](https://github.com/gmansillo/simplefilemanager/wiki/Managing-categories)  
+[Documents management](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started-:-Uploading-documents)  
 [Linking to menu](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Linking-to-menu)  
 [Global Options](https://github.com/gmansillo/simplefilemanager/wiki/Getting-started:-Global-options)  
 
