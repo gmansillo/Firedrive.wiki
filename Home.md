@@ -1,4 +1,4 @@
-**Simple** (aka **Simple File Manager**) is a component for organizing documents in Joomla!&reg; CMS. It combines powerful ACLs with an extremely simple interface, giving you the possibility of creating private user areas or public download centers in minutes.
+**Simple** (aka **Simple File Manager**) is a free extension for managing documents in Joomla!&reg; CMS. Simple combines powerful ACLs with an extremely simple interface, giving you the possibility of creating private user areas or public download centers in minutes.
 
 ## Resources
 * [Home page](https://gmansillo.github.com/simple)  
