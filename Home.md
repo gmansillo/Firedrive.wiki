@@ -12,11 +12,9 @@ Simple is available on [Joomla Web Installer](https://docs.joomla.org/Install_fr
 If you need further informations refer to the [official Joomla! documentation](https://docs.joomla.org/Installing_an_extension).
 
 ## Supported versions of Joomla!
-At this moment, Simple supports only Joomla 3. Older versions aren't compatible with Simple. If you want to use Joomla! on existing websites made with Joomla! 2.5 or 1.5, you'll need to upgrade them at least to Joomla! 3.5.
+At this moment, Simple supports only **Joomla 3**. Older versions aren't compatible with Simple. This means that if you want to use Joomla! on existing Joomla! 2.5 websites, you'll need to upgrade them at least to Jomla 3.5
 
-## First steps
-You can create categories from **Components** -> **Documents** -> **Categories**. You need to create at leatst one category before you can start to upload documents.
-For uploading documents, go to **Components** -> **Documents** -> **Documents**.
-
+  
+  
 > 💡 **Documentation is still a work in progress** then some contents could be unavailable. If you're willing to contribute, please [reach out](mailto:giovanni.mansillo@gmail.com)!
 
