@@ -1,16 +1,20 @@
 This short guide wil show you how to **setup a download center** after installing Simple.
 
 ### Categories
-> Categories can give you more options for structuring your documents.
+Categories can give you more options for structuring your documents. When you install Simple, it comes with no default category so you need to create a new one. To add a new category go to 
 
-When you install Simple, it comes with no default category so you need to create a new one. To add a new category go to **Components** -> **Documents** -> **Categories** and then click on the green **New** button in the toolbar. Categories don't have a lot of properties. If you plan to have many categories, you can write a brief description of each one of them in order to avoid mistakes when you add documents to them. However, adding description is not mandatory, so you can simply add a **Title** for your category and press the green **Save** button.
+>**Components** -> **Documents** -> **Categories**
 
-> NB. You can use the same interface for editing, managing and deleting categories
+and then click on the green **New** button in the toolbar. Categories don't have a lot of properties. If you plan to have many categories, you can write a brief description of each one of them in order to avoid mistakes when you add documents to them. However, adding description is not mandatory, so you can simply add a **Title** for your category and press the green **Save** button.
+
+NB. You can use the same interface for editing, managing and deleting categories
 
 ### Documents
-Once you created at least one category, you can start uploading documents. Move to **Components** -> **Documents** -> **Documents** and click on the green "**New**" button in the toolbar. Enter **required params** and **select a document** to upload (nb.: you'll get an alert if selected file exceeds maximum file size supported by **your server**). Finally, click on the green "**Save**" button in order to confirm your settings. Saving will take some time depending on uploaded file size. 
+Once you created at least one category, you can start uploading documents. Move to
+> **Components** -> **Documents** -> **Documents**
+and click on the green "**New**" button in the toolbar. Enter **required params** and **select a document** to upload (nb.: you'll get an alert if selected file exceeds maximum file size supported by **your server**). Finally, click on the green "**Save**" button in order to confirm your settings. Saving will take some time depending on uploaded file size. 
 
-> NB. SimpleFileManager doesn't put a limit to upload file size but your provider does. Take a look at [this page](http://stackoverflow.com/questions/2184513/php-change-the-maximum-upload-file-size) to learn more.
+NB. SimpleFileManager doesn't put a limit to upload file size but your provider does. Take a look at [this page](http://stackoverflow.com/questions/2184513/php-change-the-maximum-upload-file-size) to learn more.
 
 
 ### Menu item
