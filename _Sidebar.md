@@ -1,6 +1,7 @@
 [[[http://gmansillo.github.io/simple/logo_176.png|alt="Simple Logo"|height=210px|width=210px]]](https://gmansillo.github.com/simple)
 
-## Simple
+Simple
+===============
 
 ### Getting Started
 [Categories management categories](https://github.com/gmansillo/simple/wiki/Managing-categories)  
