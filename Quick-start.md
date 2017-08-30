@@ -1,7 +1,9 @@
 This short guide wil show you how to **setup a download center** after installing Simple.
 
 ## Categories
-Categories can give you more options for structuring your documents. When you install Simple, it comes with no default category so you need to create a new one. To add a new category go to 
+Categories can give you more options for structuring your documents. When you install Simple, it comes with no default category so you need to create a new one. 
+
+To add a new category go to 
 
 >**Components** -> **Documents** -> **Categories**
 
