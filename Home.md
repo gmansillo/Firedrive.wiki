@@ -8,17 +8,17 @@
 * [Examples](http://demo.simplefilemanager.eu/)
 
 ## Installation
-Simple is available on [Joomla Web Installer](https://docs.joomla.org/Install_from_Web). If you prefer to install it manually, [download the latest release](http://gmansillo.github.io/simple/) then login into your **Joomla! Administrative Panel** and upload the package into the **Extension Manager**.
+Simple is available on [Joomla Web Installer](https://docs.joomla.org/Install_from_Web). If you prefer to install it manually, [download the latest release](http://gmansillo.github.io/simple/) then login into your **Joomla! Administrative Panel** and upload the package into the **Extension Manager**.  
+If you need further informations refer to the [official Joomla! documentation](https://docs.joomla.org/Installing_an_extension).
 
-If you need further informations about this procedure, refer to the [official Joomla! documentation](https://docs.joomla.org/Installing_an_extension).
+## Supported versions of Joomla!
+At this moment, Simple supports only Joomla 3. Older versions aren't compatible with Simple. If you want to use Joomla! on existing websites made with Joomla! 2.5 or 1.5, you'll need to upgrade them at least to Joomla! 3.5.
 
 ## First steps
-Start uploading documents from **Components** -> **Documents** or copying in your browser:
+Start creating at least one category from **Components** -> **Documents** -> **Catgegories**, then upload you can upload documents from **Components** -> **Documents** -> **Documents**. If you prefer to copy and paste:
 
-'''http://yoursite.com/administrator/index.php?option=com_simplefilemanager'''
-
-Customize your installation by clicking
-
+''' Category management: http://yoursite.com/administrator/index.php?option=com_categories&extension=com_simplefilemanager  
+''' Category management: http://yoursite.com/administrator/index.php?option=com_simplefilemanager&view=simplefilemanagers
 
 > 💡 **Documentation is still a work in progress** then some contents could be unavailable. If you're willing to contribute, please [reach out](mailto:giovanni.mansillo@gmail.com)!
 
