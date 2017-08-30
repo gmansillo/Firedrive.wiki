@@ -15,7 +15,10 @@ If you need further informations refer to the [official Joomla! documentation](h
 At this moment, Simple supports only Joomla 3. Older versions aren't compatible with Simple. If you want to use Joomla! on existing websites made with Joomla! 2.5 or 1.5, you'll need to upgrade them at least to Joomla! 3.5.
 
 ## First steps
-Start creating at least one category from **Components** -> **Documents** -> **Catgegories**, then upload you can upload documents from **Components** -> **Documents** -> **Documents**. If you prefer to copy and paste:
+You can create categories from **Components** -> **Documents** -> **Categories**. You need to create at leatst one category before you can start to upload documents.
+For uploading documents, go to **Components** -> **Documents** -> **Documents**.
+
+If you prefer to copy and paste:
 
 Category management
 ```
