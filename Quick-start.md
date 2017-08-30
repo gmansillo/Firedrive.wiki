@@ -11,7 +11,9 @@ NB. You can use the same interface for editing, managing and deleting categories
 
 ### Documents
 Once you created at least one category, you can start uploading documents. Move to
+
 > **Components** -> **Documents** -> **Documents**
+
 and click on the green "**New**" button in the toolbar. Enter **required params** and **select a document** to upload (nb.: you'll get an alert if selected file exceeds maximum file size supported by **your server**). Finally, click on the green "**Save**" button in order to confirm your settings. Saving will take some time depending on uploaded file size. 
 
 NB. SimpleFileManager doesn't put a limit to upload file size but your provider does. Take a look at [this page](http://stackoverflow.com/questions/2184513/php-change-the-maximum-upload-file-size) to learn more.
