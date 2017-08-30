@@ -1,0 +1,1 @@
+This short guide wil show you how to setup a download center after installing Simple. Let's go.
