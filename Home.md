@@ -2,10 +2,10 @@
 
 ## Resources
 * [Project page](https://gmansillo.github.com/simple)  
-* [Introduction](https://github.com/gmansillo/simple/blob/master/README.md)  
+* [Introduction](https://github.com/gmansillo/simple/blob/master/README.md)
+* [Demo](http://demo.simplefilemanager.eu/)  
 * [Release notes](https://github.com/gmansillo/simple/blob/master/CHANGES.md)  
 * [License](https://github.com/gmansillo/simple/blob/master/LICENSE.md)  
-* [Examples](http://demo.simplefilemanager.eu/)
 
 ## Installation
 Simple is available on [Joomla Web Installer](https://docs.joomla.org/Install_from_Web). If you prefer to install it manually, [download the latest release](http://gmansillo.github.io/simple/) then login into your **Joomla! Administrative Panel** and upload the package into the **Extension Manager**.  
