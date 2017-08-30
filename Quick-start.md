@@ -10,8 +10,9 @@ and then click on the green **New** button in the toolbar. Categories don't have
 NB. You can use the same interface for editing, managing and deleting categories
 
 ## Documents
-Once you created at least one category, you can start uploading documents. Move to
+Once you created at least one category, you can start uploading documents. Documents are items you want to share with your users: they can be pdfs, text files, images, zips or any physical file type.
 
+To upload documents move to:
 > **Components** -> **Documents** -> **Documents**
 
 and click on the green "**New**" button in the toolbar. Enter **required params** and **select a document** to upload (nb.: you'll get an alert if selected file exceeds maximum file size supported by **your server**). Finally, click on the green "**Save**" button in order to confirm your settings. Saving will take some time depending on uploaded file size. 
