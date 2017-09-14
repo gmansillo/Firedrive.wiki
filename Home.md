@@ -7,6 +7,9 @@
 * [Release notes](https://github.com/gmansillo/simple/blob/master/CHANGES.md)  
 * [License](https://github.com/gmansillo/simple/blob/master/LICENSE.md)  
 
+## Requirements
+Simple needs Joomla! 3.7+ and PHP 5.4+ to run. Also a MySQL/MariaDB database instance is required. 
+
 ## Installation
 Simple is available on [Joomla Web Installer](https://docs.joomla.org/Install_from_Web). If you prefer to install it manually, [download the latest release](http://gmansillo.github.io/simple/) then login into your **Joomla! Administrative Panel** and upload the package into the **Extension Manager**.  
 If you need further informations refer to the [official Joomla! documentation](https://docs.joomla.org/Installing_an_extension).
