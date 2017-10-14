@@ -1,6 +1,6 @@
 [[[http://gmansillo.github.io/simple/logo_176.png|alt="Simple Logo"|height=210px|width=210px]]](https://gmansillo.github.com/simple)
 
-Simple Documentation
+Simple
 ===============
 * [Home](https://github.com/gmansillo/simple/wiki/)
 * [Quick start](https://github.com/gmansillo/simple/wiki/Quick-start)
