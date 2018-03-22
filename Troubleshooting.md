@@ -9,12 +9,13 @@ Create at least a document category and check user rights.
 ### Can't upload big files
 
 Edit and increase the following values in your php.ini: 
-```memory_limit = 64M
+```
+memory_limit = 64M
 upload_max_filesize = 64M
 post_max_size = 64M
 file_uploads = On
-max_execution_time = 300```
-
+max_execution_time = 300
+```
 
 ### Can't find Simple File Manage in installed extensions list
 
