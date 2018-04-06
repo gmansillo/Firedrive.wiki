@@ -1,5 +1,4 @@
-## Introduction
-### Get started with Simple File Manager, the world’s most intuitive Joomla! component for creating download centers
+## Get started with Simple File Manager, the world’s most intuitive Joomla! component for creating download centers
 
 **Simple Simple File Manager** (a.k.a. **Simple**) is a free extension for managing documents in Joomla!&reg; CMS. Simple combines powerful ACLs with an extremely simple interface, giving you the possibility of creating private user areas or public download centers in minutes.
 
