@@ -5,11 +5,11 @@ This wiki is the main source of documentation for **webmasters** working with (o
 
 # Quick navigation
 
-| About | Setup Guide | Advanced Functionality | Troubleshooting |
+| About | Setup Guide | Customization | Troubleshooting |
 |---|---|---|---|
 | ![](https://github.com/snowplow/snowplow/wiki/images/help.png) | ![](https://github.com/snowplow/snowplow/wiki/images/tools.png) | ![](https://github.com/snowplow/snowplow/wiki/images/database.png) | ![](https://github.com/snowplow/snowplow/wiki/images/users.png) |
-| [About Simple File Manager](https://github.com/gmansillo/simplefilemanager/wiki) | [Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start) | [Advanced functionalities](#) | [Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting) |
-| Introducing Simple File Manager - why it exists and what it does | A step-by-step guide to configure Simple File Manager | Advanced functionalities in Simple File Manager | How to solve most commont issues in Simple File Manager |
+| [About Simple File Manager](https://github.com/gmansillo/simplefilemanager/wiki) | [Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start) | [Customization](#) | [Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting) |
+| Introducing Simple File Manager - why it exists and what it does | A step-by-step guide to configure Simple File Manager | Configure advanced functionalities in Simple File Manager | How to solve most commont issues in Simple File Manager |
 
 # Questions or need help?
 
