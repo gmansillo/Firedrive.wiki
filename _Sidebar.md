@@ -2,10 +2,10 @@
 - [Home](https://github.com/gmansillo/simple/wiki/)
 - [About](https://github.com/gmansillo/simple/wiki/About)
 - [Setup Guide](https://github.com/gmansillo/simple/wiki/Quick-start)
-  - [Global settings](https://github.com/gmansillo/simple/wiki/Global-Settings)
+ - [Global settings](https://github.com/gmansillo/simple/wiki/Global-Settings)
 - [Advanced functionalities](#)
-  - [Edit notification email contents](https://github.com/gmansillo/simple/wiki/Tricks:-Edit-notification-email-contents)
-  - [Increase max upload file size](https://github.com/gmansillo/simple/wiki/Tricks:-increase-the-maximum-upload-file-size)
+ - [Edit notification email contents](https://github.com/gmansillo/simple/wiki/Tricks:-Edit-notification-email-contents)
+ - [Increase max upload file size](https://github.com/gmansillo/simple/wiki/Tricks:-increase-the-maximum-upload-file-size)
 - [Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting)
 
 ### External references
