@@ -1,5 +1,4 @@
 [[http://www.simplefilemanager.eu/img/logo.svg|alt="Simple Logo"|height=210px|width=210px]]
-
 - [Home](https://github.com/gmansillo/simple/wiki/)
 - [Quick start](https://github.com/gmansillo/simple/wiki/Quick-start)
 - [Global settings](https://github.com/gmansillo/simple/wiki/Global-Settings)
