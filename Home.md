@@ -5,16 +5,13 @@ This wiki is the main source of documentation for **webmasters** working with (o
 
 # Quick navigation
 
-| About | Examples | Setup Guide | Advanced Functionality |
+| About | Setup Guide | Advanced Functionality | Troubleshooting |
 |---|---|---|---|
 | ![](https://github.com/snowplow/snowplow/wiki/images/help.png) | ![](https://github.com/snowplow/snowplow/wiki/images/users.png) | ![](https://github.com/snowplow/snowplow/wiki/images/tools.png) | ![](https://github.com/snowplow/snowplow/wiki/images/database.png) |
-| [About Simple File Manager](https://github.com/gmansillo/simplefilemanager/wiki) | [Example](#) | [Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start) | [Advanced Functionality](#) |
-| Introducing Simple File Manager - why it exists and what it does | Some smart ways of using Simple File Manager for your purposes | A step-by-step guide to configure Simple File Manager | Detailed technical documentation on Simple File Manager |
+| [About Simple File Manager](https://github.com/gmansillo/simplefilemanager/wiki) | [Example](#) | [Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start) | [Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting) |
+| Introducing Simple File Manager - why it exists and what it does | A step-by-step guide to configure Simple File Manager |  | How to solve most commont issues in Simple File Manager |
 
 # Questions or need help?
-
-
-***
 
 > :bulb: **Documentation is still a work in progress** then some contents could be unavailable.  If you're willing to contribute, please [reach out](mailto:giovanni.mansillo@gmail.com)!
 
