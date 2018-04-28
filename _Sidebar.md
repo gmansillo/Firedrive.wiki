@@ -1,19 +1,16 @@
-[[http://www.simplefilemanager.eu/img/logo.svg|alt="Simple Logo"|height=210px|width=210px]]
-  
+[[[http://www.simplefilemanager.eu/img/logo.svg|alt="Simple Logo"|height=210px|width=210px]]](https://github.com/gmansillo/simplefilemanager/)  
 Documentation
 ======
-**[Home](https://github.com/gmansillo/simple/wiki/)**  
+**[About](https://github.com/gmansillo/simplefilemanager/wiki/About)**  
 
-**[About](https://github.com/gmansillo/simple/wiki/About)**  
-
-**[Setup Guide](https://github.com/gmansillo/simple/wiki/Quick-start)**  
-- [Global settings](https://github.com/gmansillo/simple/wiki/Global-Settings)  
+**[Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start)**  
+- [Global settings](https://github.com/gmansillo/simplefilemanager/wiki/Global-Settings)  
   
 **Customization**  
-- [Edit notification email contents](https://github.com/gmansillo/simple/wiki/Tricks:-Edit-notification-email-contents)  
-- [Increase max upload file size](https://github.com/gmansillo/simple/wiki/Tricks:-increase-the-maximum-upload-file-size) 
+- [Edit notification email contents](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-Edit-notification-email-contents)  
+- [Increase max upload file size](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-increase-the-maximum-upload-file-size) 
  
-**[Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting)**
+**[Troubleshooting](https://github.com/gmansillo/simplefilemanager/wiki/Troubleshooting)**
   
 ### External references  
 - **[JED](https://extensions.joomla.org/extension/simple-file-manager/)**
