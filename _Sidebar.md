@@ -1,6 +1,6 @@
-<center>
-[[http://www.simplefilemanager.eu/img/logo.svg|alt="Simple Logo"|height=180px|width=180px]](https://gmansillo.github.com/simplefilemanager)
-</center>
+<p text-align="center">
+[http://www.simplefilemanager.eu/img/logo.svg|alt="Simple Logo"|height=180px|width=180px]
+</p>
 
 Simple
 ===============
