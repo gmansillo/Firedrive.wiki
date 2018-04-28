@@ -1,5 +1,5 @@
-Welcome to **Simple File Manager** - the world’s most intuitive Joomla! component for creating download centers
-the open-source, created by Giovanni Mansillo.
+Welcome to **Simple File Manager** - the most intuitive component for creating download centers
+in Joomla!™, created by Giovanni Mansillo.
 
 This wiki is the main source of documentation for **webmasters** working with (or contributing to) the Simple File Manager project. If this is your first time hearing about Simple File Manager, take a look to the [Simple File Manager Readme](https://github.com/gmansillo/simplefilemanager/blob/master/README.md).
 
