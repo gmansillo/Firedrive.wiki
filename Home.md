@@ -13,5 +13,5 @@ This wiki is the main source of documentation for **webmasters** working with (o
 
 # Questions or need help?
 
-> :bulb: **Documentation is still a work in progress** then some contents could be unavailable.  If you're willing to contribute, please [reach out](mailto:giovanni.mansillo@gmail.com)!
+> :bulb: **Documentation is still a work in progress** then some contents could be unavailable.
 
