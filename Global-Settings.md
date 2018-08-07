@@ -1,6 +1,8 @@
-Simple has a lot of compelling features, including automatic email notifications and a clear responsive interface. Global options offer you the possibility to activate and customize them.
+Simple has a lot of **compelling features**, including automatic email notifications and a clear responsive interface. Global settings offer you the possibility to activate and **customize** them.
 
-You can manage Global Settings by clicking on the **Options** button in Simple admin view. Here is an (almost) complete list of Simple global settings:  
+You can manage Global Settings by clicking on the "**Options**" button in Simple File Manager's admin view.
+
+Here is a complete (:crossed_fingers:) list of settings available in Simple File Manager:  
  
     
 | Option/Functionality                      | Description   | Default value  |
@@ -17,7 +19,8 @@ You can manage Global Settings by clicking on the **Options** button in Simple a
 | **License**                                   | If enabled, shows the document license (with relative link, if specified in document details) in frontend   | Yes  |
 | **Icon**                                      | If enabled, shows the document icon in frontend   | Yes  |
 | **Default icon**                              | Select the default icon to show for files without an icon specified in document details.  |   |
-| **Forbidden extensions**                      | Set wich extensions (separated by commas) should be forbidden on the system. If a file with one of those extensions is uploaded, it'll be rejected by the system  | exe, js, css, dll, htaccess, php, php3, php4, phtml, pl, py, jsp, asp, htm, html, shtml, sh, cgi  |
 | **View reserved documents**                   | Show/Hide unaccessible documents in frontend  | No |
 | **Link on title**                             | Show a link to the document details on its title in category view  | Yes  |
 | **'No item available' message**               | If enabled, shows a message when no item is available for a specified category  | Yes  |
+
+**Available settings may vary** among Simple File Manager versions since new features are added/removed at any update.
