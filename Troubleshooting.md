@@ -14,6 +14,8 @@ upload_max_filesize = 64M
 post_max_size = 64M
 max_execution_time = 300
 ```
+It's possibile that you need to restart your webserver for applying new settings.
+
 
 ### Can't upload some kind of files
 
