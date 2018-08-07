@@ -26,19 +26,9 @@ Click on the green "**New**" button in the toolbar, then type a document title, 
 
 Finally, click on the green "**Save**" button in order to start uploading the document. Saving task will take some time depending on uploaded file size. 
 
-## Add a menu item
-Now it's time to show documents to the world. The most suitable way to make your download center reachable from the frontend is to **create a menu item** related to Simple File Manager.
+## Show documents in frontend
+Now it's time to show documents to the world. The most suitable way to make your download center reachable from the frontend is to **create a menu item** related to Simple File Manager. You can link a single document, an entire category or a list of all the available categories.
 
-:construction_worker_woman: I'm currently working on this part of the documentation so it could result incomplete. Sorry for the inconvenience
+:construction_worker_woman: **Documentation is still a work in progress** then some contents could be unavailable.
 
-
-| Install from url | Install from URL Guide | Customization | Troubleshooting |
-|---|---|---|---|
-| ![](https://github.com/snowplow/snowplow/wiki/images/help.png) | ![](https://github.com/snowplow/snowplow/wiki/images/tools.png) | ![](https://github.com/snowplow/snowplow/wiki/images/database.png) | ![](https://github.com/snowplow/snowplow/wiki/images/users.png) |
-| [About Simple File Manager](https://github.com/gmansillo/simplefilemanager/wiki) | [Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start) | [Customization](#) | [Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting) |
-| Introducing Simple File Manager - why it exists and what it does | A step-by-step guide to configure Simple File Manager | Configure advanced functionalities in Simple File Manager | How to solve most commont issues in Simple File Manager |
-
-# Questions or need help?
-
-> :bulb: **Documentation is still a work in progress** then some contents could be unavailable.
 
