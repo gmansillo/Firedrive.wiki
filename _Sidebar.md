@@ -3,8 +3,7 @@ Documentation
 ======
 **[Quick start](https://github.com/gmansillo/simplefilemanager/wiki/)**  
 
-**[Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start)**  
-- [Global settings](https://github.com/gmansillo/simplefilemanager/wiki/Global-Settings)  
+**[Global settings](https://github.com/gmansillo/simplefilemanager/wiki/Global-Settings)**
   
 **Customization**  
 - [Edit notification email contents](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-Edit-notification-email-contents)  
