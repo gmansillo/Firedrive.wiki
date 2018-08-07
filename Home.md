@@ -4,9 +4,9 @@ in Joomla!™, created by **Giovanni Mansillo**. If this is your first time hear
 
 # Quick start
 
-Let's start **installing Simple File Manager**! Select one of the following procedures:
+Let's start **installing Simple File Manager** via the "Install from url" procedure:
 
-| About | Setup Guide | Customization | Troubleshooting |
+| Install from url | Install from URL Guide | Customization | Troubleshooting |
 |---|---|---|---|
 | ![](https://github.com/snowplow/snowplow/wiki/images/help.png) | ![](https://github.com/snowplow/snowplow/wiki/images/tools.png) | ![](https://github.com/snowplow/snowplow/wiki/images/database.png) | ![](https://github.com/snowplow/snowplow/wiki/images/users.png) |
 | [About Simple File Manager](https://github.com/gmansillo/simplefilemanager/wiki) | [Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start) | [Customization](#) | [Troubleshooting](https://github.com/gmansillo/simple/wiki/Troubleshooting) |
