@@ -7,7 +7,7 @@ It's located at the top left of the page. If you can't see it, be sure that at l
 
 ### Can't upload files that are bigger than "x" MB
 
-This issue is due to a misconfiguration of your server. In order to solve it, increase following values in your _php.ini_: 
+This issue is due to a misconfiguration of your server. In order to solve it you have to increase following values in your _php.ini_: 
 ```
 memory_limit = 64M
 upload_max_filesize = 64M
