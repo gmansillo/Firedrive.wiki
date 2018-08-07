@@ -1,5 +1,3 @@
-## Troubleshooting
-
 ### Can't find the ":heavy_plus_sign: New" button in Documents list
 
 It's located at the top left of the page. If you can't see it, be sure that at least a document category exists and check user creating rights.  
