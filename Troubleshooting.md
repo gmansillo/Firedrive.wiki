@@ -5,7 +5,7 @@
 It's located at the top left of the page. If you can't see it, be sure that at least a document category exists and check user creating rights.  
 
 
-### Can't upload files bigger than "x" MB
+### Can't upload files that are bigger than "x" MB
 
 This issue is due to a misconfiguration of your server. In order to solve it, increase following values in your _php.ini_: 
 ```
