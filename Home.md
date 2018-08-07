@@ -9,7 +9,7 @@ Let's start **installing Simple File Manager** via the "Install from url" proced
 2. active the "**Install from URL**" tab and paste the following url in the Install from URL field: `http://service.simplefilemanager.eu/delivery/get.php`
 3. click on the **"Check and Install**" button and wait the completion of the installation procedure.
 
-That's all!  
+That's all! :smile:  
 In case of problems, please refer to the [troubleshooting section](https://github.com/gmansillo/simple/wiki/Troubleshooting) of this wiki.
 
 ## Categories
@@ -17,7 +17,7 @@ Simple File Manager comes with no default categories then you need to create at 
 
 To add a new category go to  **Components > Simple File Manager > Categories**, then click on the green **New** button in the toolbar.  
 
-Categories don't have a lot of properties, just type a title and press the Save button for finishing. If you plan to have many categories, you can write a brief description for each of them. 
+Categories don't have a lot of properties, just type a title and press the Save button for finishing. If you plan to have many categories, you can write a brief description for each of them.  
 
 ## Documents
 Once you created at least one category, you can start uploading documents moving to **Components > Simple File Manager > Documents**.
@@ -29,6 +29,6 @@ Finally, click on the green "**Save**" button in order to start uploading the do
 ## Show documents in frontend
 Now it's time to show documents to the world. The most suitable way to make your download center reachable from the frontend is to [create a menu item](https://github.com/gmansillo/SimpleFileManager/wiki/Getting-started:-Linking-to-menu) related to Simple File Manager. You can link a **single document**, an **entire category** or a **list of all the available categories**.
 
-:construction_worker_woman: **Documentation is still a work in progress** then some contents could be unavailable.
+:warning:  **Documentation is still a work in progress** then some contents could be unavailable.
 
 
