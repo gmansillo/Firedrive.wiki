@@ -27,7 +27,7 @@ Click on the green "**New**" button in the toolbar, then type a document title, 
 Finally, click on the green "**Save**" button in order to start uploading the document. Saving task will take some time depending on uploaded file size. 
 
 ## Show documents in frontend
-Now it's time to show documents to the world. The most suitable way to make your download center reachable from the frontend is to **create a menu item** related to Simple File Manager. You can link a single document, an entire category or a list of all the available categories.
+Now it's time to show documents to the world. The most suitable way to make your download center reachable from the frontend is to [create a menu item](https://github.com/gmansillo/SimpleFileManager/wiki/Getting-started:-Linking-to-menu) related to Simple File Manager. You can link a **single document**, an **entire category** or a **list of all the available categories**.
 
 :construction_worker_woman: **Documentation is still a work in progress** then some contents could be unavailable.
 
