@@ -14,6 +14,8 @@ max_execution_time = 300
 ```
 It's possibile that you need to restart your webserver for applying new settings.
 
+Further informations [here](https://github.com/gmansillo/simplefilemanager/wiki/Tricks:-increase-the-maximum-upload-file-size).
+
 
 ### Can't upload some kind of files
 
