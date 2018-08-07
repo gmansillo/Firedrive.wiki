@@ -1,7 +1,7 @@
 [[[http://www.simplefilemanager.eu/img/././logo.svg|alt="Simple Logo"|height=210px|width=210px]]](https://github.com/gmansillo/simplefilemanager/)  
 Documentation
 ======
-**[About](https://github.com/gmansillo/simplefilemanager/wiki/About)**  
+**[Quick start](https://github.com/gmansillo/simplefilemanager/wiki/)**  
 
 **[Setup Guide](https://github.com/gmansillo/simplefilemanager/wiki/Quick-start)**  
 - [Global settings](https://github.com/gmansillo/simplefilemanager/wiki/Global-Settings)  
