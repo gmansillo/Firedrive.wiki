@@ -42,10 +42,10 @@ Try to disable "Scan uploaded files" in JHackguard global Options.
 Specified update server refers to an unsupported version. Automatic updates for that version are no longer available.
 
 
-### Simple File Manager downloads PDFs instead of showing them in browser
+### Simple File Manager downloads documents (PDF, audio, etc) instead of showing them in browser
 
 Uncheck "Force download" flag in component configuration.
-If it continues to downlad the document instead of showing it, it's possible that your browser isn't able to show it or doesn't support this feature. You can try to install a plugin for reading PDFs or change browser.
+If it continues to downlad the document instead of showing it, it's possible that your browser isn't able to show that kind of file or doesn't support this feature.
 
 
 ### I get "JFolder::create: Path not in open_basedir paths" error
