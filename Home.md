@@ -9,7 +9,7 @@ Let's start **installing Simple File Manager** via the "Install from url" proced
 2. active the "**Install from URL**" tab and paste the following url in the Install from URL field: `http://service.simplefilemanager.eu/delivery/get.php`
 3. click on the **"Check and Install**" button and wait the completion of the installation procedure.
 
-That's all! :smile:  
+That's all!  
 In case of problems, please refer to the [troubleshooting section](https://github.com/gmansillo/simple/wiki/Troubleshooting) of this wiki.
 
 ## Categories
