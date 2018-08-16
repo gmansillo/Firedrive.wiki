@@ -2,7 +2,7 @@
 Documentation 
 ======
 **[Quick start](https://github.com/gmansillo/simplefilemanager/wiki/)**  
-**Installation**  
+**Installation**(https://github.com/gmansillo/simplefilemanager/wiki/Installation)**  
 **Document creation**  
 **Frontend views**  
 **[Global settings](https://github.com/gmansillo/simplefilemanager/wiki/Global-Settings)**  
