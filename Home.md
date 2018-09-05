@@ -11,18 +11,3 @@ Let's start **installing Simple File Manager** via the "Install from url" proced
 
 That's all!  
 In case of problems, please refer to the [troubleshooting section](https://github.com/gmansillo/simple/wiki/Troubleshooting) of this wiki.
-
-## Categories
-Simple File Manager comes with no default categories then you need to create at least a new one after component installation. Categories can give you more options for structuring your documents.  
-
-To add a new category go to  **Components > Simple File Manager > Categories**, then click on the green **New** button in the toolbar.  
-
-Categories don't have a lot of properties, just type a title and press the Save button for finishing. If you plan to have many categories, you can write a brief description for each of them.  
-
-## Documents
-Once you created at least one category, you can start uploading documents moving to **Components > Simple File Manager > Documents**.
-
-Click on the green "**New**" button in the toolbar, then type a document title, choose a category and select the document you want to upload. You'll be noticed in case of the selected file exceeds the maximum file size supported by **your server**.
-
-Finally, click on the green "**Save**" button in order to start uploading the document. Saving task will take some time depending on uploaded file size. 
-
