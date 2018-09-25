@@ -5,8 +5,8 @@ Following software are required in order to running Firedrive:
 | Software | Recommended version | Minimum version | More information |
 |---|---|---|---|
 | Joomla | 3.8+ | 3.7 | https://www.joomla.org/ |
-| PHP | 5.6 or 7.0 + | 5.4 | http://php.net/ |
-| MySql/MariaDB (*) | 5.5.3 + | 5.1 | https://www.mysql.com/it/ |
+| PHP | 5.6 or 7.0+ | 5.4 | http://php.net/ |
+| MySql/MariaDB (*) | 5.5.3+ | 5.1 | https://www.mysql.com/it/ |
 | Apache (**) | 2.4 | 2.0 (***) | https://www.apache.org/ |
 
 ( * ) Firedrive runs on other database engines supported by Joomla! drivers (SQL Server, PostgreSQL) but complete support is not guaranteed.  
