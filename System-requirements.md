@@ -9,6 +9,8 @@ Following software are required in order to running Firedrive:
 | MySql/MariaDB (*) | 5.5.3+ | 5.1 | https://www.mysql.com/it/ |
 | Apache (**) | 2.4 | 2.0 (***) | https://www.apache.org/ |
 
+Responsivity in frontend is guaranteed starting from Internet Explorer 9.
+
 ( * ) Firedrive runs on other database engines supported by Joomla! drivers (SQL Server, PostgreSQL) but complete support is not guaranteed.  
 ( ** ) Firedrive runs correctly also on Nginx, IIS and other web servers but the maximum level of security can't be guaranteed on these engines because the lack of support to .htaccess files  
 ( *** ) For previous Apache versions you are required to edit components/com_firedrive/uploads/.htaccess in the following way: 
