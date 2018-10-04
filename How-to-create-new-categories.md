@@ -1,0 +1,3 @@
+<p>FireDrive comes with no default categories then you need to create at least a new one after component installation. Categories can give you more options for structuring your documents: when you'll upload new documents, you'll have to select in wich category to save it.</p>
+<p>To add a new category go to <strong>Components &gt; FireDrive &gt; Categories</strong>, then click on the green <strong>New</strong> button in the toolbar.</p>
+<p>Categories don't have a lot of properties, just type a title and press the Save button for finishing. If you plan to have many categories, you can write a brief description for each of them.</p>
